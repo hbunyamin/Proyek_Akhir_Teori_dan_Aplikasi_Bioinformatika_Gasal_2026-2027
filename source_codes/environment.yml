@@ -1,0 +1,22 @@
+name: garlic_gwas
+channels:
+  - defaults
+dependencies:
+  - numpy
+  - tabix
+  - jupyterlab
+  - fastp
+  - samtools
+  - openjdk=17
+  - matplotlib
+  - gatk4
+  - htslib
+  - pandas
+  - bcftools
+  - bwa
+  - python=3.11
+  - plink2
+  - gemma
+  - seaborn
+  - cyvcf2
+prefix: /home/hendra-rossevine/miniconda3/envs/garlic_gwas
