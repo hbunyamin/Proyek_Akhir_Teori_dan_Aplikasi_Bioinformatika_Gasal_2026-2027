@@ -1,7 +1,7 @@
 # Proyek Akhir Teori dan Aplikasi Bioinformatika Gasal 2026-2027
 Repo ini merupakan tempat dokumen dan source code dari Proyek Akhir  KOM2621 Teori dan Aplikasi Bioinformatika yang diadakan di Semester Gasal 2026/2027.
 
-Proyek akhir ini berjudul Analisis Asosiasi Genom Menyeluruh (GWAS) Karakter Bolting pada Bawang Putih (_Allium sativum L_.). Berikut adalah abstrak dari proyek akhir ini.
+Proyek akhir ini berjudul **Analisis Asosiasi Genom Menyeluruh (GWAS) Karakter Bolting pada Bawang Putih (_Allium sativum L_.)**. Berikut adalah abstrak dari proyek akhir ini.
 
 ## Abstrak
 > Bawang putih (_Allium sativum L._) merupakan komoditas hortikultura bernilai ekonomi tinggi tetapi perbanyakan klonal (_clonal propagation_) membatasi variasi genetik dan karakter bolting memengaruhi ukuran umbi serta masa simpan. Penelitian ini bertujuan menganalisis asosiasi genom menyeluruh (_Genome-wide Association Studies_, GWAS) karakter bolting pada 99 aksesi (accession) bawang putih menggunakan model campuran linear (_Linear Mixed Model_). Data sekuensing genom menyeluruh (_whole-genome sequencing data_) diproses melalui kontrol kualitas (_quality control_), pemetaan terhadap genom referensi **ASM1415589v2**, pemanggilan varian (_variant calling_), dan penyaringan
