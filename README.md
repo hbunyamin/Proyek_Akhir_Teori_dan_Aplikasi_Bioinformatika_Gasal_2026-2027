@@ -24,5 +24,5 @@ Folder `source_codes` berisi kode program yang dieksekusi untuk memperoleh hasil
 Dataset dan detil tidak dimasukkan semua karena keterbatasan tempat. Bila ada pertanyaan, pertanyaan dapat disampaikan ke `bunyaminhendra@apps.ipb.ac.id`.
 
 ## Slides dan Video Presentasi
-Slides presentasi dapat diunduh di [**sini**]
-Video presentasi dapat diakses di [**sini**](https://drive.google.com/file/d/1BMH8VRVbPJhYxZo61JnI8unk1qjaiAkq/view?usp=sharing)
+**Slides presentasi** dapat diunduh di [**sini**](https://drive.google.com/file/d/1PLpnDXEKI4I7rzS9KznQmJ05c5WuyWJI/view?usp=sharing).     
+**Video presentasi** dapat diakses di [**sini**](https://drive.google.com/file/d/1BMH8VRVbPJhYxZo61JnI8unk1qjaiAkq/view?usp=sharing).
