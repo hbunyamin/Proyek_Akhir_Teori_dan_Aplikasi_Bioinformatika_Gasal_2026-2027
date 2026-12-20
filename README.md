@@ -18,6 +18,10 @@ Folder `documents` berisi `01-the-abstract.pdf`, `02-Laporan-Akhir-Proyek-UAS-Bi
 `04-pernyataan_kontribusi_anggota.docx` adalah kontribusi yang telah dikerjakan oleh para anggota tim. 
     
 `bonus-Slides-Analisis-GWAS-Bawang-Putih-v2.pdf` merupakan slides yang digunakan untuk menjelaskan proyek akhir ini.   
-      
+    
+Folder `source_codes` berisi kode program yang dieksekusi untuk memperoleh hasil-hasil, yaitu _Manhattan plot_, _QQ plot_, dan **ringkasan statistik hasil GWAS study** dengan menggunakan _Linear Mixed Model_.    
+    
+Dataset dan detil tidak dimasukkan semua karena keterbatasan tempat. Bila ada pertanyaan, pertanyaan dapat disampaikan ke `bunyaminhendra@apps.ipb.ac.id`.
+
 ## Video
 Video presentasi dapat diakses di [**sini**](https://drive.google.com/file/d/1BMH8VRVbPJhYxZo61JnI8unk1qjaiAkq/view?usp=sharing)
