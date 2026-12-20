@@ -10,10 +10,14 @@ SNP bialelik. Analisis GWAS dengan **GEMMA** menghasilkan 1.412.927 SNP bernilai
     
 ## Penjelasan Folder
 Folder `documents` berisi `01-the-abstract.pdf`, `02-Laporan-Akhir-Proyek-UAS-Bioinformatika.pdf`, `04-pernyataan_kontribusi_anggota.docx`, dan `bonus-Slides-Analisis-GWAS-Bawang-Putih-v2.pdf`.    
-`01-the-abstract.pdf` merupakan abstrak dari proyek akhir ini.     
-`02-Laporan-Akhir-Proyek-UAS-Bioinformatika.pdf` adalah laporan akhir dari proyek akhir ini.     
-`04-pernyataan_kontribusi_anggota.docx` adalah kontribusi yang telah dikerjakan oleh para anggota tim.     
-`bonus-Slides-Analisis-GWAS-Bawang-Putih-v2.pdf` merupakan slides yang digunakan untuk menjelaskan proyek akhir ini.   
     
+`01-the-abstract.pdf` merupakan abstrak dari proyek akhir ini.
+    
+`02-Laporan-Akhir-Proyek-UAS-Bioinformatika.pdf` adalah laporan akhir dari proyek akhir ini.
+     
+`04-pernyataan_kontribusi_anggota.docx` adalah kontribusi yang telah dikerjakan oleh para anggota tim. 
+    
+`bonus-Slides-Analisis-GWAS-Bawang-Putih-v2.pdf` merupakan slides yang digunakan untuk menjelaskan proyek akhir ini.   
+      
 ## Video
 Video presentasi dapat diakses di [**sini**](https://drive.google.com/file/d/1BMH8VRVbPJhYxZo61JnI8unk1qjaiAkq/view?usp=sharing)
